@@ -1,0 +1,52 @@
+/target
+/web/dist/
+/.playwright-mcp/
+__pycache__/
+re/ghidra/
+re/extracted/
+re/decoded/
+re/work/
+specs/data/drawlog/demos/*.drawlog.xz
+/sessions/*
+!/sessions/README.md
+# not published: process history, personal packaging, screenshots of the original game
+/docs/briefs/
+/docs/archive/
+/packaging/local/
+*.png
+*.jpg
+!/packaging/**/*.png
+/CLAUDE.local.md
+/tools/fmath_xplat/target/
+# I18N G3: thcrap-import caches and packs (default under /target); never commit anything from thpatch.
+*.jpeg
+*.bmp
+*.webp
+/packs/
+/thcrap/
+lang_*/
+# User-provided game data and session caches: never commit.
+/testdata/
+# Build outputs and personal signing material: never commit.
+*.apk
+*.aab
+*.keystore
+*.jks
+keystore.properties
+android/local.properties
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+/dist/
+*.dat
+*.pak
+*.hdi
+*.fdi
+*.d88
+*.exe
+session/
+android/app/src/main/assets/th08.dat
+android/app/src/main/assets/thbgm.dat
+android/app/src/main/assets/th08.pak
+android/app/src/main/assets/thbgm.pak

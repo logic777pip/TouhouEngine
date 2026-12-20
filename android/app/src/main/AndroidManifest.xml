@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+  <!-- No storage or network permission: game data is read through SAF only. -->
+  <application android:label="@string/app_name" android:icon="@mipmap/ic_launcher"
+      android:extractNativeLibs="false" android:allowBackup="true" android:hasFragileUserData="true"
+      android:fullBackupContent="@xml/backup_rules" android:dataExtractionRules="@xml/data_extraction_rules">
+    <!-- Auto Backup keeps score.dat, th08.cfg, port.cfg and replay/ only (res/xml); "keep app data" on uninstall. -->
+    <!-- Universal importer/detector: SAF folder or ZIP, no game data copied. -->
+    <activity android:name=".EngineLauncherActivity" android:exported="true" android:theme="@style/Theme.Th08"
+        android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode">
+      <intent-filter>
+        <action android:name="android.intent.action.MAIN"/>
+        <category android:name="android.intent.category.LAUNCHER"/>
+      </intent-filter>
+    </activity>
+    <!-- TH08 advanced settings; writes port.cfg / launch.cfg in filesDir. -->
+    <activity android:name=".LauncherActivity" android:exported="false" android:theme="@style/Theme.Th08"/>
+    <!-- TH07 (SDL3) and TH10 (SDL2) run in their own processes: the two SDL
+         copies never share a process, and each core gets a clean GL context. -->
+    <activity android:name="com.zun.th07.PerfectCherryBlossom" android:exported="false" android:process=":th07"
+        android:enableOnBackInvokedCallback="false"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+    <activity android:name="com.zun.th10.GameActivity" android:exported="false" android:process=":th10"
+        android:enableOnBackInvokedCallback="false"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+    <activity android:name="com.zun.th06.GameActivity" android:exported="false" android:process=":th06"
+        android:enableOnBackInvokedCallback="false"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+    <activity android:name="com.zun.th09.GameActivity" android:exported="false" android:process=":th09"
+        android:enableOnBackInvokedCallback="false"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+    <activity android:name="com.zun.th11.GameActivity" android:exported="false" android:process=":th11"
+        android:enableOnBackInvokedCallback="false"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+    <!-- The Rust game (lib th08, GameActivity.kt); own process, ended by the game on Quit so the next Play starts
+         fresh. Back goes to the game only, through its OnBackInvokedCallback (API 33+) or KEYCODE_BACK. -->
+    <activity android:name=".GameActivity" android:exported="false" android:process=":game"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|keyboard|navigation|uiMode|density|fontScale|fontWeightAdjustment|locale|layoutDirection|colorMode"
+        android:screenOrientation="sensorLandscape" android:theme="@android:style/Theme.NoTitleBar.Fullscreen">
+      <meta-data android:name="android.app.lib_name" android:value="th08"/>
+    </activity>
+  </application>
+</manifest>

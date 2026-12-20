@@ -1,0 +1,4021 @@
+{
+  "entries": [
+    {
+      "audience": "player",
+      "default": "",
+      "group": "game_data",
+      "help": "game folder with th08.dat and thbgm.dat (also the first plain argument)",
+      "ja": {
+        "help": "th08.dat と thbgm.dat のあるゲームフォルダ（最初の引数でも指定可）",
+        "label": "ゲームフォルダ",
+        "summary": "th08.dat と thbgm.dat のあるフォルダ",
+        "unit": "",
+        "words": []
+      },
+      "key": "game_dir",
+      "kind": {
+        "type": "path"
+      },
+      "label": "Game folder",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "包含 th08.dat 和 thbgm.dat 的游戏文件夹（也可作为第一个普通参数传入）",
+        "label": "游戏文件夹",
+        "summary": "包含 th08.dat 和 thbgm.dat 的文件夹",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Folder with th08.dat and thbgm.dat",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "auto",
+      "group": "language",
+      "help": "language of this screen and the port menu: auto (system language), ja, en or ru",
+      "ja": {
+        "help": "この画面と移植版メニューの言語: auto（システムの言語）、ja、en、ru",
+        "label": "言語",
+        "summary": "設定画面の言語",
+        "unit": "",
+        "words": [
+          {
+            "label": "システムの言語",
+            "value": "auto"
+          },
+          {
+            "label": "日本語",
+            "value": "ja"
+          },
+          {
+            "label": "English",
+            "value": "en"
+          },
+          {
+            "label": "中文",
+            "value": "ru"
+          }
+        ]
+      },
+      "key": "language",
+      "kind": {
+        "choices": [
+          "auto",
+          "ja",
+          "en",
+          "ru"
+        ],
+        "type": "enum"
+      },
+      "label": "Language",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "本界面和移植版菜单的语言：auto（跟随系统语言）、ja、en 或 ru",
+        "label": "语言",
+        "summary": "设置界面的语言",
+        "unit": "",
+        "words": [
+          {
+            "label": "跟随系统",
+            "value": "auto"
+          },
+          {
+            "label": "日本語",
+            "value": "ja"
+          },
+          {
+            "label": "English",
+            "value": "en"
+          },
+          {
+            "label": "中文",
+            "value": "ru"
+          }
+        ]
+      },
+      "summary": "Language of the settings screens",
+      "unit": "",
+      "words": [
+        {
+          "label": "System",
+          "value": "auto"
+        },
+        {
+          "label": "日本語",
+          "value": "ja"
+        },
+        {
+          "label": "English",
+          "value": "en"
+        },
+        {
+          "label": "中文",
+          "value": "ru"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "follow",
+      "group": "language",
+      "help": "language of dialogue and other game text: follow (the screen language), ja (original) or the code of an installed translation (en, ru, de, pt-br…)",
+      "ja": {
+        "help": "会話などゲーム内テキストの言語: follow（画面の言語に合わせる）、ja（オリジナル）、またはインストール済みの翻訳の言語コード（en、ru、de、pt-br…）",
+        "label": "ゲーム内テキストの言語",
+        "summary": "ゲーム中のテキストの言語",
+        "unit": "",
+        "words": [
+          {
+            "label": "画面の言語に合わせる",
+            "value": "follow"
+          },
+          {
+            "label": "日本語（オリジナル）",
+            "value": "ja"
+          }
+        ]
+      },
+      "key": "game_text",
+      "kind": {
+        "choices": [
+          "follow",
+          "ja"
+        ],
+        "type": "enum"
+      },
+      "label": "Game text language",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "对话等游戏内文本的语言：follow（跟随界面语言）、ja（原文）或已安装翻译的语言代码（en、ru、de、pt-br…）",
+        "label": "游戏文本语言",
+        "summary": "游戏内文本的语言",
+        "unit": "",
+        "words": [
+          {
+            "label": "跟随界面语言",
+            "value": "follow"
+          },
+          {
+            "label": "日本語（原文）",
+            "value": "ja"
+          }
+        ]
+      },
+      "summary": "Language of the in-game text",
+      "unit": "",
+      "words": [
+        {
+          "label": "Same as the screens",
+          "value": "follow"
+        },
+        {
+          "label": "日本語 (original)",
+          "value": "ja"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "1",
+      "group": "display",
+      "help": "window size 640x480 times this (native)",
+      "ja": {
+        "help": "ウィンドウサイズを 640x480 のこの倍率にする（ネイティブ版）",
+        "label": "ウィンドウサイズ",
+        "summary": "640×480 の何倍で表示するか",
+        "unit": "×",
+        "words": []
+      },
+      "key": "scale",
+      "kind": {
+        "max": 4,
+        "min": 1,
+        "type": "int"
+      },
+      "label": "Window size",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "窗口大小为 640x480 的该倍数（原生版）",
+        "label": "窗口大小",
+        "summary": "以 640×480 为基准的窗口放大倍数",
+        "unit": "×",
+        "words": []
+      },
+      "summary": "Window size as a multiple of 640×480",
+      "unit": "×",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "display",
+      "help": "start fullscreen (native; F11 or Alt+Enter toggles and saves)",
+      "ja": {
+        "help": "フルスクリーンで起動（ネイティブ版。F11 か Alt+Enter で切り替えて保存）",
+        "label": "フルスクリーン",
+        "summary": "フルスクリーンで起動",
+        "unit": "",
+        "words": []
+      },
+      "key": "fullscreen",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Fullscreen",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "以全屏启动（原生版；F11 或 Alt+Enter 可切换并保存）",
+        "label": "全屏",
+        "summary": "以全屏启动",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Start in fullscreen",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "on",
+      "group": "display",
+      "help": "present with vsync (default on); frame pacing is separate",
+      "ja": {
+        "help": "垂直同期して表示（初期値はオン）。フレームレート制御とは別です",
+        "label": "垂直同期",
+        "summary": "フレームをディスプレイに同期",
+        "unit": "",
+        "words": []
+      },
+      "key": "vsync",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "VSync",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "垂直同步显示（默认开启）；帧率控制是单独的设置",
+        "label": "垂直同步",
+        "summary": "将画面与显示器同步",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Sync frames to the display",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "0",
+      "group": "display",
+      "help": "extra margin on every screen edge in dp, for phones whose cutout / corner insets are wrong",
+      "ja": {
+        "help": "画面の各辺に追加する余白 (dp)。ノッチや角の領域が正しく取れない端末向け",
+        "label": "画面の余白 (dp)",
+        "summary": "画面の端に空けておく余白",
+        "unit": " dp",
+        "words": [
+          {
+            "label": "なし",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "screen_margin",
+      "kind": {
+        "max": 200,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Screen margin (dp)",
+      "persist": true,
+      "platforms": [
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "在每个屏幕边缘额外留出的边距（单位 dp），适用于刘海或圆角区域识别异常的机型",
+        "label": "屏幕边距 (dp)",
+        "summary": "屏幕边缘额外留出的空白",
+        "unit": " dp",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Extra space kept clear at the screen edges",
+      "unit": " dp",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "on",
+      "group": "display",
+      "help": "show this screen at start; when off, hold Shift while th08 starts (web: ?launcher=1) to see it again",
+      "ja": {
+        "help": "起動時にこの画面を表示する。オフの場合、th08 の起動中に Shift を押し続ける（Web 版: ?launcher=1）と再び表示されます",
+        "label": "起動時にこの画面を表示",
+        "summary": "ゲーム開始前にこの画面を表示",
+        "unit": "",
+        "words": []
+      },
+      "key": "launcher",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Show this screen at start",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "启动时显示本界面；关闭后，在 th08 启动时按住 Shift（Web 版：?launcher=1）可再次打开",
+        "label": "启动时显示本界面",
+        "summary": "开始游戏前显示本界面",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Show this screen before the game starts",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "on",
+      "group": "display",
+      "help": "ask GitHub at most once a day, from this screen only, whether a newer release exists; nothing is sent but the request itself",
+      "ja": {
+        "help": "この画面からのみ、1日1回まで GitHub に新しいリリースがあるか問い合わせます。リクエスト以外は何も送信しません",
+        "label": "アップデートを確認",
+        "summary": "新しいバージョンが出たらこの画面に表示します",
+        "unit": "",
+        "words": []
+      },
+      "key": "update_check",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Check for updates",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "仅在本界面、每天最多一次向 GitHub 查询是否有新版本；除请求本身外不会发送任何内容",
+        "label": "检查更新",
+        "summary": "有新版本时在本界面提示",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Show on this screen when a newer version is out",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "on",
+      "group": "display",
+      "help": "open the port menu when the window, browser tab or Android app loses focus during a stage (notification shade, split screen)",
+      "ja": {
+        "help": "ステージ中にウィンドウやブラウザのタブがフォーカスを失ったらポートメニューを開く",
+        "label": "フォーカスを失ったら一時停止",
+        "summary": "ステージ中に別のウィンドウへ切り替えるとポートメニューを開く",
+        "unit": "",
+        "words": []
+      },
+      "key": "pause_unfocused",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Pause when unfocused",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "关卡中窗口、浏览器标签页或安卓应用失去焦点时（下拉通知栏、分屏）打开移植版菜单",
+        "label": "失去焦点时暂停",
+        "summary": "关卡中切到其他窗口时打开移植版菜单",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Open the port menu when you switch away in a stage",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "sharp",
+      "group": "display",
+      "help": "window scaling: smooth (bilinear), sharp (crisp pixels with smooth edges) or nearest",
+      "ja": {
+        "help": "ウィンドウの拡大方法: smooth（バイリニア）、sharp（くっきりしたピクセルと滑らかな境目）、nearest",
+        "label": "拡大フィルタ",
+        "summary": "画面をウィンドウに合わせて拡大する方法",
+        "unit": "",
+        "words": [
+          {
+            "label": "スムーズ",
+            "value": "smooth"
+          },
+          {
+            "label": "シャープ",
+            "value": "sharp"
+          },
+          {
+            "label": "ドット",
+            "value": "nearest"
+          }
+        ]
+      },
+      "key": "scale_filter",
+      "kind": {
+        "choices": [
+          "smooth",
+          "sharp",
+          "nearest"
+        ],
+        "type": "enum"
+      },
+      "label": "Scaling filter",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "窗口缩放方式：smooth（双线性）、sharp（像素清晰、边缘平滑）或 nearest",
+        "label": "缩放滤镜",
+        "summary": "画面缩放到窗口的方式",
+        "unit": "",
+        "words": [
+          {
+            "label": "平滑",
+            "value": "smooth"
+          },
+          {
+            "label": "锐利",
+            "value": "sharp"
+          },
+          {
+            "label": "像素化",
+            "value": "nearest"
+          }
+        ]
+      },
+      "summary": "How the picture is scaled to the window",
+      "unit": "",
+      "words": [
+        {
+          "label": "Smooth",
+          "value": "smooth"
+        },
+        {
+          "label": "Sharp",
+          "value": "sharp"
+        },
+        {
+          "label": "Pixelated",
+          "value": "nearest"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "display",
+      "help": "scale the picture by the largest whole multiple of 640x480 that fits",
+      "ja": {
+        "help": "収まる最大の 640x480 の整数倍で画面を拡大する",
+        "label": "整数倍拡大",
+        "summary": "640×480 の整数倍だけで拡大",
+        "unit": "",
+        "words": []
+      },
+      "key": "integer_scale",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Integer scaling",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "按能容纳的最大 640x480 整数倍缩放画面",
+        "label": "整数倍缩放",
+        "summary": "只按 640×480 的整数倍缩放",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Scale only by whole multiples of 640×480",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "100",
+      "group": "sound",
+      "help": "port master volume in percent (the game's own BGM volume option stays as it is)",
+      "ja": {
+        "help": "ポートの全体音量（パーセント）。ゲーム自身の BGM 音量設定はそのまま",
+        "label": "全体音量",
+        "summary": "ゲームの音すべての音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "volume_master",
+      "kind": {
+        "max": 100,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Master volume",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "移植版的总音量（百分比，游戏自带的 BGM 音量设置保持不变）",
+        "label": "总音量",
+        "summary": "游戏所有声音的音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Volume of all game sound",
+      "unit": "%",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "100",
+      "group": "sound",
+      "help": "port music volume in percent",
+      "ja": {
+        "help": "ポートの BGM 音量（パーセント）",
+        "label": "BGM 音量",
+        "summary": "音楽の音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "volume_bgm",
+      "kind": {
+        "max": 100,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Music volume",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "移植版的音乐音量（百分比）",
+        "label": "音乐音量",
+        "summary": "音乐的音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Volume of the music",
+      "unit": "%",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "100",
+      "group": "sound",
+      "help": "port sound effect volume in percent",
+      "ja": {
+        "help": "ポートの効果音音量（パーセント）",
+        "label": "効果音音量",
+        "summary": "効果音の音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "volume_se",
+      "kind": {
+        "max": 100,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Sound effects volume",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "移植版的音效音量（百分比）",
+        "label": "音效音量",
+        "summary": "音效的音量",
+        "unit": "%",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Volume of the sound effects",
+      "unit": "%",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "on",
+      "group": "sound",
+      "help": "mute the sound while the window or browser tab is not focused",
+      "ja": {
+        "help": "ウィンドウやブラウザのタブにフォーカスがない間は音を消す",
+        "label": "非アクティブ時にミュート",
+        "summary": "別のウィンドウがアクティブな間は音を消す",
+        "unit": "",
+        "words": []
+      },
+      "key": "mute_unfocused",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Mute when unfocused",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "窗口或浏览器标签页未获得焦点时静音",
+        "label": "失去焦点时静音",
+        "summary": "其他窗口处于活动状态时静音",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Silence the game while another window is active",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "0",
+      "group": "sound",
+      "help": "audio output buffer in frames (0 = the device default); raise it if the sound crackles",
+      "ja": {
+        "help": "音声出力バッファ（フレーム数、0 = デバイスの既定値）。音が途切れるときは大きくする",
+        "label": "オーディオバッファ",
+        "summary": "出力バッファの大きさ。大きくすると音切れが減る",
+        "unit": " フレーム",
+        "words": [
+          {
+            "label": "自動",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "audio_buffer",
+      "kind": {
+        "max": 8192,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Audio buffer",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "音频输出缓冲区大小（单位：帧，0 = 设备默认值）；声音爆音时请调大",
+        "label": "音频缓冲",
+        "summary": "输出缓冲区大小，调大可减少爆音",
+        "unit": " 帧",
+        "words": [
+          {
+            "label": "自动",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Output buffer size; larger fixes crackling",
+      "unit": " frames",
+      "words": [
+        {
+          "label": "Auto",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "accessibility",
+      "help": "colour filter on the window picture: off, protan, deutan, tritan (colour-vision correction) or high_contrast",
+      "ja": {
+        "help": "ウィンドウ画面のカラーフィルタ: off、protan、deutan、tritan（色覚補正）、high_contrast",
+        "label": "カラーフィルタ",
+        "summary": "色覚やコントラストに合わせて色を調整",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "off"
+          },
+          {
+            "label": "1 型色覚",
+            "value": "protan"
+          },
+          {
+            "label": "2 型色覚",
+            "value": "deutan"
+          },
+          {
+            "label": "3 型色覚",
+            "value": "tritan"
+          },
+          {
+            "label": "ハイコントラスト",
+            "value": "high_contrast"
+          }
+        ]
+      },
+      "key": "color_filter",
+      "kind": {
+        "choices": [
+          "off",
+          "protan",
+          "deutan",
+          "tritan",
+          "high_contrast"
+        ],
+        "type": "enum"
+      },
+      "label": "Colour filter",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "窗口画面的颜色滤镜：off、protan、deutan、tritan（色觉校正）或 high_contrast",
+        "label": "颜色滤镜",
+        "summary": "根据色觉或对比度调整颜色",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "off"
+          },
+          {
+            "label": "红色盲",
+            "value": "protan"
+          },
+          {
+            "label": "绿色盲",
+            "value": "deutan"
+          },
+          {
+            "label": "蓝色盲",
+            "value": "tritan"
+          },
+          {
+            "label": "高对比度",
+            "value": "high_contrast"
+          }
+        ]
+      },
+      "summary": "Colours adjusted for colour vision or contrast",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": "off"
+        },
+        {
+          "label": "Protanopia",
+          "value": "protan"
+        },
+        {
+          "label": "Deuteranopia",
+          "value": "deutan"
+        },
+        {
+          "label": "Tritanopia",
+          "value": "tritan"
+        },
+        {
+          "label": "High contrast",
+          "value": "high_contrast"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "100",
+      "group": "accessibility",
+      "help": "picture gamma in percent (100 = unchanged; higher brightens dark areas)",
+      "ja": {
+        "help": "画面のガンマ（パーセント、100 = 変更なし。上げると暗い所が明るくなる）",
+        "label": "明るさ",
+        "summary": "画面のガンマ。上げると暗い所が明るくなる",
+        "unit": "%",
+        "words": [
+          {
+            "label": "標準",
+            "value": "100"
+          }
+        ]
+      },
+      "key": "brightness",
+      "kind": {
+        "max": 200,
+        "min": 50,
+        "type": "int"
+      },
+      "label": "Brightness",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "画面伽马值（百分比，100 = 不变；调高可提亮暗部）",
+        "label": "亮度",
+        "summary": "画面伽马值，调高可提亮暗部",
+        "unit": "%",
+        "words": [
+          {
+            "label": "标准",
+            "value": "100"
+          }
+        ]
+      },
+      "summary": "Gamma of the picture; higher brightens dark areas",
+      "unit": "%",
+      "words": [
+        {
+          "label": "Normal",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "accessibility",
+      "help": "hitbox viewer: off, player (the player's hit box and graze area) or all (plus bullets, lasers and enemies); F3 or the port menu switches it in the game",
+      "ja": {
+        "help": "当たり判定ビューア: off、player（自機の当たり判定とグレイズ範囲）、all（弾・レーザー・敵も）。ゲーム中は F3 か移植版メニューで切り替え",
+        "label": "当たり判定表示",
+        "summary": "当たり判定の形を表示（リプレイは変わらない）",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "off"
+          },
+          {
+            "label": "自機",
+            "value": "player"
+          },
+          {
+            "label": "すべて",
+            "value": "all"
+          }
+        ]
+      },
+      "key": "hitboxes",
+      "kind": {
+        "choices": [
+          "off",
+          "player",
+          "all"
+        ],
+        "type": "enum"
+      },
+      "label": "Hitboxes",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "判定框显示：off、player（自机判定和擦弹范围）或 all（再加上弹幕、激光和敌人）；游戏中可用 F3 或移植版菜单切换",
+        "label": "判定框显示",
+        "summary": "显示碰撞判定轮廓（不影响录像）",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "off"
+          },
+          {
+            "label": "自机",
+            "value": "player"
+          },
+          {
+            "label": "全部",
+            "value": "all"
+          }
+        ]
+      },
+      "summary": "Outline the collision shapes (replays stay the same)",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": "off"
+        },
+        {
+          "label": "Player",
+          "value": "player"
+        },
+        {
+          "label": "All",
+          "value": "all"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "auto",
+      "group": "touch",
+      "help": "touch overlay: auto (touch platforms), on, off",
+      "ja": {
+        "help": "タッチオーバーレイ: auto（タッチ対応の環境で表示）、on、off",
+        "label": "タッチオーバーレイ",
+        "summary": "タッチ画面用の画面上ボタン",
+        "unit": "",
+        "words": [
+          {
+            "label": "自動",
+            "value": "auto"
+          },
+          {
+            "label": "オン",
+            "value": "on"
+          },
+          {
+            "label": "オフ",
+            "value": "off"
+          }
+        ]
+      },
+      "key": "touch",
+      "kind": {
+        "choices": [
+          "auto",
+          "on",
+          "off"
+        ],
+        "type": "enum"
+      },
+      "label": "Touch overlay",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "触屏按键：auto（触屏平台自动显示）、on、off",
+        "label": "触屏按键",
+        "summary": "触屏用的屏幕按键",
+        "unit": "",
+        "words": [
+          {
+            "label": "自动",
+            "value": "auto"
+          },
+          {
+            "label": "开启",
+            "value": "on"
+          },
+          {
+            "label": "关闭",
+            "value": "off"
+          }
+        ]
+      },
+      "summary": "On-screen buttons for touch screens",
+      "unit": "",
+      "words": [
+        {
+          "label": "Auto",
+          "value": "auto"
+        },
+        {
+          "label": "On",
+          "value": "on"
+        },
+        {
+          "label": "Off",
+          "value": "off"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "drag",
+      "group": "touch",
+      "help": "movement: drag (the player follows the finger's movement) or a floating stick",
+      "ja": {
+        "help": "移動方法: ドラッグ（自機が指の動きについてくる）またはフローティングスティック",
+        "label": "移動方法",
+        "summary": "指で自機を動かす方法",
+        "unit": "",
+        "words": [
+          {
+            "label": "ドラッグ",
+            "value": "drag"
+          },
+          {
+            "label": "フローティングスティック",
+            "value": "stick"
+          }
+        ]
+      },
+      "key": "touch_move",
+      "kind": {
+        "choices": [
+          "drag",
+          "stick"
+        ],
+        "type": "enum"
+      },
+      "label": "Movement",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "移动方式：drag（自机跟随手指移动）或浮动摇杆",
+        "label": "移动方式",
+        "summary": "手指控制自机移动的方式",
+        "unit": "",
+        "words": [
+          {
+            "label": "拖动",
+            "value": "drag"
+          },
+          {
+            "label": "浮动摇杆",
+            "value": "stick"
+          }
+        ]
+      },
+      "summary": "How your finger moves the player",
+      "unit": "",
+      "words": [
+        {
+          "label": "Drag",
+          "value": "drag"
+        },
+        {
+          "label": "Floating stick",
+          "value": "stick"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "right",
+      "group": "common",
+      "help": "right: Esc at the top right and the bomb bar on the left; left: Esc at the top left and the bomb bar on the right (for left-handed players)",
+      "ja": {
+        "help": "右利き: Esc は右上、ボム帯は左側。左利き: Esc は左上、ボム帯は右側",
+        "label": "利き手",
+        "summary": "Esc ボタンとボム帯の位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "右利き",
+            "value": "right"
+          },
+          {
+            "label": "左利き",
+            "value": "left"
+          }
+        ]
+      },
+      "key": "touch_handed",
+      "kind": {
+        "choices": [
+          "right",
+          "left"
+        ],
+        "type": "enum"
+      },
+      "label": "Handedness",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "右手：Esc 在右上，B 判定区在左侧黑边；左手：Esc 在左上，B 判定区在右侧黑边",
+        "label": "惯用手",
+        "summary": "Esc 按钮与 B 判定区的位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "右手",
+            "value": "right"
+          },
+          {
+            "label": "左手",
+            "value": "left"
+          }
+        ]
+      },
+      "summary": "Side of the Esc button and the bomb bar",
+      "unit": "",
+      "words": [
+        {
+          "label": "Right",
+          "value": "right"
+        },
+        {
+          "label": "Left",
+          "value": "left"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "common",
+      "help": "touch drag moves the player 1:1 with no per-frame speed limit; FOCUS no longer slows movement. Replays store the exact movement in a .rpyv file next to the .rpy",
+      "ja": {
+        "help": "タッチドラッグを 1:1 で動かし、1 フレームの速度上限をなくします。FOCUS では減速しません。リプレイは .rpy の隣に .rpyv を保存します",
+        "label": "チート移動",
+        "summary": "速度上限なしのタッチドラッグ",
+        "unit": "",
+        "words": []
+      },
+      "key": "cheat_move",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Cheat movement",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "触屏拖动 1:1 移动，不限制每帧速度；Focus 不再减速。回放会在 .rpy 旁保存 .rpyv 速度文件",
+        "label": "作弊移动",
+        "summary": "触屏拖动取消速度上限",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Touch drag without the speed cap",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "100",
+      "group": "touch",
+      "help": "drag sensitivity in percent (100 = the player follows the finger 1:1 on the game picture)",
+      "ja": {
+        "help": "ドラッグ感度（パーセント）。100 = ゲーム画面上で自機が指と 1:1 で動く",
+        "label": "ドラッグ感度 %",
+        "summary": "指の動きに対する自機の移動量",
+        "unit": "%",
+        "words": []
+      },
+      "key": "touch_sens",
+      "kind": {
+        "max": 400,
+        "min": 25,
+        "type": "int"
+      },
+      "label": "Drag sensitivity %",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "拖动灵敏度（百分比，100 = 自机在游戏画面上与手指 1:1 移动）",
+        "label": "拖动灵敏度 %",
+        "summary": "手指移动时自机的位移量",
+        "unit": "%",
+        "words": []
+      },
+      "summary": "How far the player moves per finger move",
+      "unit": "%",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "hold",
+      "group": "touch",
+      "help": "FOCUS button: held, or a toggle",
+      "ja": {
+        "help": "低速（FOCUS）ボタン: 押している間だけ、または切り替え",
+        "label": "低速ボタン",
+        "summary": "押している間だけ低速か、タップで切り替えか",
+        "unit": "",
+        "words": [
+          {
+            "label": "押している間",
+            "value": "hold"
+          },
+          {
+            "label": "切り替え",
+            "value": "toggle"
+          }
+        ]
+      },
+      "key": "touch_focus",
+      "kind": {
+        "choices": [
+          "hold",
+          "toggle"
+        ],
+        "type": "enum"
+      },
+      "label": "Focus button",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "FOCUS（低速）按钮：按住生效，或点击切换",
+        "label": "低速按钮",
+        "summary": "按住按钮或点击切换低速",
+        "unit": "",
+        "words": [
+          {
+            "label": "按住",
+            "value": "hold"
+          },
+          {
+            "label": "切换",
+            "value": "toggle"
+          }
+        ]
+      },
+      "summary": "Hold the button or tap to switch focus",
+      "unit": "",
+      "words": [
+        {
+          "label": "Hold",
+          "value": "hold"
+        },
+        {
+          "label": "Toggle",
+          "value": "toggle"
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "off",
+      "group": "touch",
+      "help": "auto-fire at start (in play only; the AUTO button toggles it)",
+      "ja": {
+        "help": "開始時にオートショットを有効にする（プレイ中のみ。AUTO ボタンで切り替え）",
+        "label": "オートショット",
+        "summary": "ボタンを押さなくてもショットを撃つ",
+        "unit": "",
+        "words": []
+      },
+      "key": "touch_autofire",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Auto-fire",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "开始时自动射击（仅在游戏中生效；AUTO 按钮可切换）",
+        "label": "自动射击",
+        "summary": "无需按住按钮即可射击",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Shoot without holding a button",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "50",
+      "group": "touch",
+      "help": "overlay opacity in percent",
+      "ja": {
+        "help": "オーバーレイの不透明度（パーセント）",
+        "label": "オーバーレイの不透明度 %",
+        "summary": "画面上ボタンの見えやすさ",
+        "unit": "%",
+        "words": []
+      },
+      "key": "touch_opacity",
+      "kind": {
+        "max": 100,
+        "min": 10,
+        "type": "int"
+      },
+      "label": "Overlay opacity %",
+      "persist": true,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "触屏按键的不透明度（百分比）",
+        "label": "按键不透明度 %",
+        "summary": "屏幕按键的可见程度",
+        "unit": "%",
+        "words": []
+      },
+      "summary": "How visible the on-screen buttons are",
+      "unit": "%",
+      "words": []
+    },
+    {
+      "audience": "player",
+      "default": "",
+      "group": "touch",
+      "help": "overlay layout per orientation (empty = default; written by the layout editor)",
+      "ja": {
+        "help": "画面の向きごとのオーバーレイ配置（空 = 初期配置。レイアウトエディタが書き込みます）",
+        "label": "オーバーレイの配置",
+        "summary": "レイアウトエディタで決めたボタン位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "touch_layout",
+      "kind": {
+        "format": "L:name,x,y,w,h,opacity,visible;…|P:…",
+        "type": "text"
+      },
+      "label": "Overlay layout",
+      "persist": true,
+      "platforms": [],
+      "ru": {
+        "help": "各屏幕方向下的按键布局（留空 = 默认布局；由布局编辑器写入）",
+        "label": "按键布局",
+        "summary": "由布局编辑器设定的按键位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Button positions from the layout editor",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "",
+      "group": "game_data",
+      "help": "where score.dat and replays are saved (default: the port config dir)",
+      "ja": {
+        "help": "score.dat とリプレイの保存先（初期値: 移植版の設定フォルダ）",
+        "label": "セーブフォルダ",
+        "summary": "スコアとリプレイの保存先",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "save_dir",
+      "kind": {
+        "type": "path"
+      },
+      "label": "Save folder",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "score.dat 和录像的保存位置（默认：移植版配置目录）",
+        "label": "存档文件夹",
+        "summary": "分数和录像的保存位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Where scores and replays are saved",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "",
+      "group": "game_data",
+      "help": "Japanese font for dialogue text (native)",
+      "ja": {
+        "help": "会話テキスト用の日本語フォント（ネイティブ版）",
+        "label": "会話フォント",
+        "summary": "会話テキスト用の日本語フォント",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "font",
+      "kind": {
+        "type": "file"
+      },
+      "label": "Dialogue font",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "用于对话文本的日文字体（原生版）",
+        "label": "对话字体",
+        "summary": "对话文本使用的日文字体",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Japanese font for dialogue text",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "presentation pack to mount: a folder or .zip, or a pack id in <game folder>/packs or <config folder>/packs; empty = the pack of the game text language (texts, fonts, images only)",
+      "ja": {
+        "help": "読み込む表示パック：フォルダか .zip、または <ゲームフォルダ>/packs か <設定フォルダ>/packs 内のパック ID。空欄 = ゲームテキストの言語のパック（テキスト・フォント・画像のみ）",
+        "label": "表示パック",
+        "summary": "翻訳パックのフォルダまたは zip",
+        "unit": "",
+        "words": [
+          {
+            "label": "ゲームテキストの言語",
+            "value": ""
+          }
+        ]
+      },
+      "key": "pack",
+      "kind": {
+        "type": "path"
+      },
+      "label": "Presentation pack",
+      "persist": false,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "要加载的显示资源包：文件夹或 .zip，或 <游戏文件夹>/packs、<配置文件夹>/packs 中的资源包 ID；留空 = 与游戏文本语言对应的资源包（仅含文本、字体和图片）",
+        "label": "显示资源包",
+        "summary": "翻译资源包的文件夹或 zip",
+        "unit": "",
+        "words": [
+          {
+            "label": "跟随游戏文本语言",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Translation pack folder or zip",
+      "unit": "",
+      "words": [
+        {
+          "label": "By game text language",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "player",
+      "default": "",
+      "group": "game_data",
+      "help": "General MIDI SoundFont (.sf2) for music mode MIDI (native; default: system soundfonts dirs)",
+      "ja": {
+        "help": "音楽を MIDI にしたときに使う General MIDI サウンドフォント (.sf2)（ネイティブ版。初期値: システムのサウンドフォントフォルダ）",
+        "label": "MIDI サウンドフォント",
+        "summary": "MIDI 音楽用のサウンドフォント",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "soundfont",
+      "kind": {
+        "type": "file"
+      },
+      "label": "MIDI SoundFont",
+      "persist": true,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "音乐以 MIDI 模式播放时使用的 General MIDI 音色库（.sf2）（原生版；默认：系统音色库目录）",
+        "label": "MIDI 音色库",
+        "summary": "MIDI 音乐使用的音色库",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "SoundFont for MIDI music",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "fixed boot RNG seed (0-65535)",
+      "ja": {
+        "help": "起動時の乱数シードを固定する (0-65535)",
+        "label": "乱数シード",
+        "summary": "起動時の乱数シードを固定",
+        "unit": "",
+        "words": [
+          {
+            "label": "ランダム",
+            "value": ""
+          }
+        ]
+      },
+      "key": "seed",
+      "kind": {
+        "max": 65535,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "RNG seed",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "固定启动时的随机数种子 (0-65535)",
+        "label": "随机种子",
+        "summary": "固定启动时的随机种子",
+        "unit": "",
+        "words": [
+          {
+            "label": "随机",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Fixed random seed at boot",
+      "unit": "",
+      "words": [
+        {
+          "label": "Random",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "start a game at that stage (also stageN[.std], idx:N)",
+      "ja": {
+        "help": "そのステージからゲームを開始（stageN[.std]、idx:N も可）",
+        "label": "開始ステージ",
+        "summary": "メニューを飛ばしてステージから開始",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          },
+          {
+            "label": "Stage 1",
+            "value": "1"
+          },
+          {
+            "label": "Stage 2",
+            "value": "2"
+          },
+          {
+            "label": "Stage 3",
+            "value": "3"
+          },
+          {
+            "label": "Stage 4A",
+            "value": "4a"
+          },
+          {
+            "label": "Stage 4B",
+            "value": "4b"
+          },
+          {
+            "label": "Stage 5",
+            "value": "5"
+          },
+          {
+            "label": "Final A",
+            "value": "6a"
+          },
+          {
+            "label": "Final B",
+            "value": "6b"
+          },
+          {
+            "label": "Extra",
+            "value": "ex"
+          }
+        ]
+      },
+      "key": "stage",
+      "kind": {
+        "choices": [
+          "1",
+          "2",
+          "3",
+          "4a",
+          "4b",
+          "5",
+          "6a",
+          "6b",
+          "ex"
+        ],
+        "type": "enum"
+      },
+      "label": "Start at stage",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "从该关卡开始游戏（也可用 stageN[.std]、idx:N）",
+        "label": "起始关卡",
+        "summary": "跳过菜单，直接从关卡开始",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          },
+          {
+            "label": "第 1 关",
+            "value": "1"
+          },
+          {
+            "label": "第 2 关",
+            "value": "2"
+          },
+          {
+            "label": "第 3 关",
+            "value": "3"
+          },
+          {
+            "label": "第 4A 关",
+            "value": "4a"
+          },
+          {
+            "label": "第 4B 关",
+            "value": "4b"
+          },
+          {
+            "label": "第 5 关",
+            "value": "5"
+          },
+          {
+            "label": "最终 A",
+            "value": "6a"
+          },
+          {
+            "label": "最终 B",
+            "value": "6b"
+          },
+          {
+            "label": "Extra",
+            "value": "ex"
+          }
+        ]
+      },
+      "summary": "Skip the menus and start at a stage",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        },
+        {
+          "label": "Stage 1",
+          "value": "1"
+        },
+        {
+          "label": "Stage 2",
+          "value": "2"
+        },
+        {
+          "label": "Stage 3",
+          "value": "3"
+        },
+        {
+          "label": "Stage 4A",
+          "value": "4a"
+        },
+        {
+          "label": "Stage 4B",
+          "value": "4b"
+        },
+        {
+          "label": "Stage 5",
+          "value": "5"
+        },
+        {
+          "label": "Final A",
+          "value": "6a"
+        },
+        {
+          "label": "Final B",
+          "value": "6b"
+        },
+        {
+          "label": "Extra",
+          "value": "ex"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "0",
+      "group": "start_game",
+      "help": "fast-forward the stage n frames on its first calc",
+      "ja": {
+        "help": "最初の処理でステージを n フレーム早送りする",
+        "label": "ステージ開始フレーム",
+        "summary": "ステージの途中まで早送り",
+        "unit": " フレーム",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "stage_frame",
+      "kind": {
+        "max": 4294967295,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Stage start frame",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "在首次计算时将关卡快进 n 帧",
+        "label": "关卡起始帧",
+        "summary": "快进到关卡中途",
+        "unit": " 帧",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Skip ahead into the stage",
+      "unit": " frames",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "shot type 0-11 or a name (reimu&yukari, ry, marisa, ...) for --stage/--ending",
+      "ja": {
+        "help": "--stage/--ending で使う自機: 0-11 または名前（reimu&yukari、ry、marisa など）",
+        "label": "自機",
+        "summary": "ステージやエンディングを直接始めるときの自機",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          },
+          {
+            "label": "霊夢＆紫（幻想の結界チーム）",
+            "value": "reimu&yukari"
+          },
+          {
+            "label": "魔理沙＆アリス（禁呪の詠唱チーム）",
+            "value": "marisa&alice"
+          },
+          {
+            "label": "咲夜＆レミリア（夢幻の紅魔チーム）",
+            "value": "sakuya&remilia"
+          },
+          {
+            "label": "妖夢＆幽々子（幽冥の住人チーム）",
+            "value": "youmu&yuyuko"
+          },
+          {
+            "label": "博麗 霊夢",
+            "value": "reimu"
+          },
+          {
+            "label": "八雲 紫",
+            "value": "yukari"
+          },
+          {
+            "label": "霧雨 魔理沙",
+            "value": "marisa"
+          },
+          {
+            "label": "アリス・マーガトロイド",
+            "value": "alice"
+          },
+          {
+            "label": "十六夜 咲夜",
+            "value": "sakuya"
+          },
+          {
+            "label": "レミリア・スカーレット",
+            "value": "remilia"
+          },
+          {
+            "label": "魂魄 妖夢",
+            "value": "youmu"
+          },
+          {
+            "label": "西行寺 幽々子",
+            "value": "yuyuko"
+          }
+        ]
+      },
+      "key": "player",
+      "kind": {
+        "choices": [
+          "reimu&yukari",
+          "marisa&alice",
+          "sakuya&remilia",
+          "youmu&yuyuko",
+          "reimu",
+          "yukari",
+          "marisa",
+          "alice",
+          "sakuya",
+          "remilia",
+          "youmu",
+          "yuyuko"
+        ],
+        "type": "enum"
+      },
+      "label": "Shot type",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "--stage/--ending 使用的自机组合：0-11 或名称（reimu&yukari、ry、marisa 等）",
+        "label": "自机组合",
+        "summary": "直接开始关卡或结局时使用的自机组合",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          },
+          {
+            "label": "灵梦＆紫",
+            "value": "reimu&yukari"
+          },
+          {
+            "label": "魔理沙＆爱丽丝",
+            "value": "marisa&alice"
+          },
+          {
+            "label": "咲夜＆蕾米莉亚",
+            "value": "sakuya&remilia"
+          },
+          {
+            "label": "妖梦＆幽幽子",
+            "value": "youmu&yuyuko"
+          },
+          {
+            "label": "灵梦",
+            "value": "reimu"
+          },
+          {
+            "label": "紫",
+            "value": "yukari"
+          },
+          {
+            "label": "魔理沙",
+            "value": "marisa"
+          },
+          {
+            "label": "爱丽丝",
+            "value": "alice"
+          },
+          {
+            "label": "咲夜",
+            "value": "sakuya"
+          },
+          {
+            "label": "蕾米莉亚",
+            "value": "remilia"
+          },
+          {
+            "label": "妖梦",
+            "value": "youmu"
+          },
+          {
+            "label": "幽幽子",
+            "value": "yuyuko"
+          }
+        ]
+      },
+      "summary": "Shot type for a direct stage or ending start",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        },
+        {
+          "label": "Reimu & Yukari",
+          "value": "reimu&yukari"
+        },
+        {
+          "label": "Marisa & Alice",
+          "value": "marisa&alice"
+        },
+        {
+          "label": "Sakuya & Remilia",
+          "value": "sakuya&remilia"
+        },
+        {
+          "label": "Youmu & Yuyuko",
+          "value": "youmu&yuyuko"
+        },
+        {
+          "label": "Reimu",
+          "value": "reimu"
+        },
+        {
+          "label": "Yukari",
+          "value": "yukari"
+        },
+        {
+          "label": "Marisa",
+          "value": "marisa"
+        },
+        {
+          "label": "Alice",
+          "value": "alice"
+        },
+        {
+          "label": "Sakuya",
+          "value": "sakuya"
+        },
+        {
+          "label": "Remilia",
+          "value": "remilia"
+        },
+        {
+          "label": "Youmu",
+          "value": "youmu"
+        },
+        {
+          "label": "Yuyuko",
+          "value": "yuyuko"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "difficulty for --stage/--ending (also e/n/h/l/x, 0-4)",
+      "ja": {
+        "help": "--stage/--ending の難易度（e/n/h/l/x、0-4 も可）",
+        "label": "難易度",
+        "summary": "ステージやエンディングを直接始めるときの難易度",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          },
+          {
+            "label": "Easy",
+            "value": "easy"
+          },
+          {
+            "label": "Normal",
+            "value": "normal"
+          },
+          {
+            "label": "Hard",
+            "value": "hard"
+          },
+          {
+            "label": "Lunatic",
+            "value": "lunatic"
+          },
+          {
+            "label": "Extra",
+            "value": "extra"
+          }
+        ]
+      },
+      "key": "rank",
+      "kind": {
+        "choices": [
+          "easy",
+          "normal",
+          "hard",
+          "lunatic",
+          "extra"
+        ],
+        "type": "enum"
+      },
+      "label": "Difficulty",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "--stage/--ending 的难度（也可用 e/n/h/l/x、0-4）",
+        "label": "难度",
+        "summary": "直接开始关卡或结局时的难度",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          },
+          {
+            "label": "简单",
+            "value": "easy"
+          },
+          {
+            "label": "普通",
+            "value": "normal"
+          },
+          {
+            "label": "困难",
+            "value": "hard"
+          },
+          {
+            "label": "狂气",
+            "value": "lunatic"
+          },
+          {
+            "label": "Extra",
+            "value": "extra"
+          }
+        ]
+      },
+      "summary": "Difficulty for a direct stage or ending start",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        },
+        {
+          "label": "Easy",
+          "value": "easy"
+        },
+        {
+          "label": "Normal",
+          "value": "normal"
+        },
+        {
+          "label": "Hard",
+          "value": "hard"
+        },
+        {
+          "label": "Lunatic",
+          "value": "lunatic"
+        },
+        {
+          "label": "Extra",
+          "value": "extra"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "player power at the first stage",
+      "ja": {
+        "help": "最初のステージでの自機のパワー",
+        "label": "開始時のパワー",
+        "summary": "最初のステージでのパワー",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "power",
+      "kind": {
+        "max": 128,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Starting power",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "第一关时的自机火力值",
+        "label": "初始火力",
+        "summary": "第一关时的自机火力",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Player power at the first stage",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "0",
+      "group": "start_game",
+      "help": "continues used, for --ending",
+      "ja": {
+        "help": "使用したコンティニュー回数（--ending 用）",
+        "label": "使用コンティニュー数",
+        "summary": "エンディング開始時に数えるコンティニュー回数",
+        "unit": "",
+        "words": [
+          {
+            "label": "なし",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "continues",
+      "kind": {
+        "max": 255,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Continues used",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "--ending 使用的续关次数",
+        "label": "已用续关数",
+        "summary": "开始结局时计入的续关次数",
+        "unit": "",
+        "words": [
+          {
+            "label": "无",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Continues counted when an ending starts",
+      "unit": "",
+      "words": [
+        {
+          "label": "None",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "start an ending: <shot><a|b|c> (bad / good 6A / good 6B) or a .end file",
+      "ja": {
+        "help": "エンディングを開始: <shot><a|b|c>（バッド / 6A グッド / 6B グッド）または .end ファイル",
+        "label": "エンディング再生",
+        "summary": "エンディングを直接見る",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "ending",
+      "kind": {
+        "format": "<shot><a|b|c> | FILE.end",
+        "type": "text"
+      },
+      "label": "Play ending",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "开始播放结局：<shot><a|b|c>（BAD / 6A GOOD / 6B GOOD）或 .end 文件",
+        "label": "播放结局",
+        "summary": "直接观看结局",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Watch an ending directly",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "start_game",
+      "help": "play a replay file or an attract demo",
+      "ja": {
+        "help": "リプレイファイルまたはデモプレイを再生",
+        "label": "リプレイ再生",
+        "summary": "リプレイファイルかデモを再生",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "replay",
+      "kind": {
+        "format": "FILE | demo0-3",
+        "type": "text"
+      },
+      "label": "Play replay",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "播放录像文件或演示动画",
+        "label": "播放录像",
+        "summary": "播放录像文件或演示",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Play a replay file or a demo",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "0",
+      "group": "start_game",
+      "help": "replay playback speed",
+      "ja": {
+        "help": "リプレイの再生速度",
+        "label": "リプレイ速度",
+        "summary": "そのリプレイの再生速度",
+        "unit": "",
+        "words": [
+          {
+            "label": "通常",
+            "value": "0"
+          },
+          {
+            "label": "スロー",
+            "value": "1"
+          },
+          {
+            "label": "早送り",
+            "value": "2"
+          }
+        ]
+      },
+      "key": "replay_speed",
+      "kind": {
+        "max": 2,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Replay speed",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "录像的播放速度",
+        "label": "录像速度",
+        "summary": "该录像的播放速度",
+        "unit": "",
+        "words": [
+          {
+            "label": "正常",
+            "value": "0"
+          },
+          {
+            "label": "慢放",
+            "value": "1"
+          },
+          {
+            "label": "快进",
+            "value": "2"
+          }
+        ]
+      },
+      "summary": "Playback speed of that replay",
+      "unit": "",
+      "words": [
+        {
+          "label": "Normal",
+          "value": "0"
+        },
+        {
+          "label": "Slowdown",
+          "value": "1"
+        },
+        {
+          "label": "Fast",
+          "value": "2"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "1",
+      "group": "start_game",
+      "help": "port replay transport rate at the start of playback (F7 / F8 change it while it plays)",
+      "ja": {
+        "help": "ポートのリプレイ再生倍率の初期値（再生中は F7 / F8 で変更）",
+        "label": "リプレイ再生倍率",
+        "summary": "リプレイを始める時の再生倍率",
+        "unit": "×",
+        "words": [
+          {
+            "label": "¼×",
+            "value": "1/4"
+          },
+          {
+            "label": "½×",
+            "value": "1/2"
+          },
+          {
+            "label": "1×",
+            "value": "1"
+          },
+          {
+            "label": "2×",
+            "value": "2"
+          },
+          {
+            "label": "4×",
+            "value": "4"
+          },
+          {
+            "label": "8×",
+            "value": "8"
+          }
+        ]
+      },
+      "key": "replay_rate",
+      "kind": {
+        "choices": [
+          "1/4",
+          "1/2",
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "type": "enum"
+      },
+      "label": "Replay rate",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "移植版开始播放录像时的倍速（播放中可用 F7 / F8 调整）",
+        "label": "录像倍速",
+        "summary": "移植版开始播放录像时的倍速",
+        "unit": "×",
+        "words": [
+          {
+            "label": "¼×",
+            "value": "1/4"
+          },
+          {
+            "label": "½×",
+            "value": "1/2"
+          },
+          {
+            "label": "1×",
+            "value": "1"
+          },
+          {
+            "label": "2×",
+            "value": "2"
+          },
+          {
+            "label": "4×",
+            "value": "4"
+          },
+          {
+            "label": "8×",
+            "value": "8"
+          }
+        ]
+      },
+      "summary": "Port playback rate a replay starts at",
+      "unit": "×",
+      "words": [
+        {
+          "label": "¼×",
+          "value": "1/4"
+        },
+        {
+          "label": "½×",
+          "value": "1/2"
+        },
+        {
+          "label": "1×",
+          "value": "1"
+        },
+        {
+          "label": "2×",
+          "value": "2"
+        },
+        {
+          "label": "4×",
+          "value": "4"
+        },
+        {
+          "label": "8×",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "save the recording to that replay slot when the game ends",
+      "ja": {
+        "help": "ゲーム終了時に記録をそのリプレイスロットに保存",
+        "label": "リプレイ保存スロット",
+        "summary": "ゲーム終了時に記録を保存",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "replay_save",
+      "kind": {
+        "max": 15,
+        "min": 1,
+        "type": "int"
+      },
+      "label": "Save replay to slot",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "游戏结束时将本次录像保存到该录像槽位",
+        "label": "保存录像到槽位",
+        "summary": "游戏结束时保存本次录像",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Save the recording when the game ends",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "input script file or inline `frames:mask,...`",
+      "ja": {
+        "help": "入力スクリプトファイル、または直接 `frames:mask,...`",
+        "label": "入力スクリプト",
+        "summary": "スクリプトによるボタン入力",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "input",
+      "kind": {
+        "format": "FILE | frames:mask,...",
+        "type": "text"
+      },
+      "label": "Input script",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "输入脚本文件，或直接写 `frames:mask,...`",
+        "label": "输入脚本",
+        "summary": "按脚本模拟按键输入",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Scripted button presses",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "cheats",
+      "help": "the player can't die",
+      "ja": {
+        "help": "自機がやられなくなる",
+        "label": "無敵",
+        "summary": "自機がやられない",
+        "unit": "",
+        "words": []
+      },
+      "key": "invuln",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Invulnerable",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "自机不会死亡",
+        "label": "无敌",
+        "summary": "自机不会死亡",
+        "unit": "",
+        "words": []
+      },
+      "summary": "The player can't die",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "cheats",
+      "help": "unlock everything in the menus",
+      "ja": {
+        "help": "メニューの項目をすべて解放する",
+        "label": "すべて解放",
+        "summary": "メニューの項目をすべて解放",
+        "unit": "",
+        "words": []
+      },
+      "key": "unlock",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Unlock everything",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "解锁菜单中的全部内容",
+        "label": "解锁全部",
+        "summary": "解锁菜单中的全部内容",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Unlock everything in the menus",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "0",
+      "group": "cheats",
+      "help": "damage per frame to every on-screen shootable enemy",
+      "ja": {
+        "help": "画面内の撃てる敵すべてに毎フレーム与えるダメージ",
+        "label": "毎フレームの敵ダメージ",
+        "summary": "すべての敵に毎フレーム与えるダメージ",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "enemy_dmg",
+      "kind": {
+        "max": 2147483647,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Enemy damage per frame",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "每帧对画面内所有可射击敌人造成的伤害",
+        "label": "每帧对敌伤害",
+        "summary": "每帧对每个敌人造成的伤害",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Damage dealt to every enemy each frame",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "cheats",
+      "help": "force the bomb index (4 = dissolve spell)",
+      "ja": {
+        "help": "ボム番号を固定する（4 = ディゾルブスペル）",
+        "label": "ボム固定",
+        "summary": "すべての自機でこのボムを使う",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          },
+          {
+            "label": "ディゾルブスペル",
+            "value": "4"
+          }
+        ]
+      },
+      "key": "bomb",
+      "kind": {
+        "max": 4,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Force bomb",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "强制指定符卡编号（4 = Dissolve Spell）",
+        "label": "强制符卡",
+        "summary": "所有机体都使用该符卡",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          },
+          {
+            "label": "Dissolve Spell",
+            "value": "4"
+          }
+        ]
+      },
+      "summary": "Use this bomb for every shot type",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        },
+        {
+          "label": "Dissolve spell",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "cheats",
+      "help": "set that shot's clear masks on every difficulty",
+      "ja": {
+        "help": "その自機のクリアフラグを全難易度に設定する",
+        "label": "クリアフラグ",
+        "summary": "自機をクリア済みにする",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "clrd",
+      "kind": {
+        "format": "SHOT,ANY[,NC]",
+        "type": "text"
+      },
+      "label": "Clear masks",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "在所有难度下设置该机体的通关标记",
+        "label": "通关标记",
+        "summary": "将机体组合标记为已通关",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Mark a shot type as cleared",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "cheats",
+      "help": "queue screen effect T at game frame F",
+      "ja": {
+        "help": "ゲームフレーム F で画面エフェクト T を予約する",
+        "label": "画面エフェクト",
+        "summary": "指定フレームで画面エフェクトを再生",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "screen_fx",
+      "kind": {
+        "format": "F:T,P0,P1,P2,P3",
+        "type": "text"
+      },
+      "label": "Screen effect",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web",
+        "android"
+      ],
+      "ru": {
+        "help": "在游戏第 F 帧排入画面特效 T",
+        "label": "画面特效",
+        "summary": "在指定帧播放画面特效",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Play a screen effect at a frame",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "save /tmp/th08_shot.png at that frame and exit (web: freeze)",
+      "ja": {
+        "help": "そのフレームで /tmp/th08_shot.png を保存して終了（Web 版: 停止）",
+        "label": "スクリーンショットのフレーム",
+        "summary": "指定フレームでスクリーンショットを保存して終了",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "shot",
+      "kind": {
+        "max": 9223372036854775807,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Screenshot at frame",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "在指定帧保存 /tmp/th08_shot.png 并退出（Web 版：暂停）",
+        "label": "截图帧",
+        "summary": "在指定帧保存截图并退出",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Save a screenshot at a frame and quit",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "send --shot through the window's scaling blit at that size",
+      "ja": {
+        "help": "--shot をウィンドウの拡大転送を通してこのサイズで撮る",
+        "label": "スクリーンショットのサイズ",
+        "summary": "そのスクリーンショットのサイズ",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "shot_size",
+      "kind": {
+        "format": "WxH",
+        "type": "text"
+      },
+      "label": "Screenshot size",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "以该尺寸经窗口缩放绘制输出 --shot 截图",
+        "label": "截图尺寸",
+        "summary": "该截图的尺寸",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Size of that screenshot",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "the mouse acts as one finger and the touch overlay is shown (test touch without a phone)",
+      "ja": {
+        "help": "マウスを 1 本の指として扱い、タッチオーバーレイを表示する（端末なしでタッチを試す）",
+        "label": "マウスをタッチとして使う",
+        "summary": "マウスを指として使う",
+        "unit": "",
+        "words": []
+      },
+      "key": "touch_mouse",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Mouse as touch",
+      "persist": false,
+      "platforms": [
+        "desktop"
+      ],
+      "ru": {
+        "help": "鼠标作为单指操作并显示触屏按键（无需手机即可测试触屏）",
+        "label": "鼠标模拟触屏",
+        "summary": "把鼠标当作手指使用",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Use the mouse as a finger",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "0",
+      "group": "tools",
+      "help": "N logic frames per drawn frame, no frame pacing",
+      "ja": {
+        "help": "描画 1 フレームごとに N フレーム処理する。フレームレート制御なし",
+        "label": "ターボ",
+        "summary": "描画 1 フレームあたりの処理フレーム数",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": "0"
+          }
+        ]
+      },
+      "key": "turbo",
+      "kind": {
+        "max": 4294967295,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Turbo",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "每绘制一帧处理 N 个逻辑帧，不做帧率控制",
+        "label": "加速",
+        "summary": "每绘制一帧所处理的逻辑帧数",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": "0"
+          }
+        ]
+      },
+      "summary": "Logic frames per drawn frame",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "draw that ANM slot's sprites in a grid",
+      "ja": {
+        "help": "その ANM スロットのスプライトを格子状に描く",
+        "label": "ANM スロットテスト",
+        "summary": "スプライトシート 1 枚を格子状に表示",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "slot_test",
+      "kind": {
+        "max": 2147483647,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "ANM slot test",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "以网格绘制该 ANM 槽位的精灵",
+        "label": "ANM 槽位测试",
+        "summary": "以网格显示一张精灵图集",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Show one sprite sheet in a grid",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "run ANM scripts live instead of the game",
+      "ja": {
+        "help": "ゲームの代わりに ANM スクリプトを実行する",
+        "label": "ANM ビューア",
+        "summary": "ゲームの代わりにアニメーションスクリプトを実行",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "anm",
+      "kind": {
+        "format": "FILE:SCRIPTS[:pf]",
+        "type": "text"
+      },
+      "label": "ANM viewer",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "代替游戏实时运行 ANM 脚本",
+        "label": "ANM 查看器",
+        "summary": "代替游戏运行动画脚本",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Run animation scripts instead of the game",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "--anm interrupts at those frames",
+      "ja": {
+        "help": "--anm でそのフレームに割り込みを送る",
+        "label": "ANM 割り込み",
+        "summary": "指定フレームでのアニメーション割り込み",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "anm_int",
+      "kind": {
+        "format": "F:ID,...",
+        "type": "text"
+      },
+      "label": "ANM interrupts",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "--anm 在这些帧触发中断",
+        "label": "ANM 中断",
+        "summary": "在指定帧触发动画中断",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Animation interrupts at frames",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "--anm VM i at (x + i*dx, y)",
+      "ja": {
+        "help": "--anm の VM i を (x + i*dx, y) に置く",
+        "label": "ANM 表示位置",
+        "summary": "アニメーションを描く位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "初期設定",
+            "value": ""
+          }
+        ]
+      },
+      "key": "anm_pos",
+      "kind": {
+        "format": "X,Y[,DX]",
+        "type": "text"
+      },
+      "label": "ANM positions",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "--anm 的 VM i 位于 (x + i*dx, y)",
+        "label": "ANM 显示位置",
+        "summary": "动画的绘制位置",
+        "unit": "",
+        "words": [
+          {
+            "label": "默认",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Where the animations are drawn",
+      "unit": "",
+      "words": [
+        {
+          "label": "Default",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "--anm forced draw mode",
+      "ja": {
+        "help": "--anm の描画モードを固定する",
+        "label": "ANM 描画モード",
+        "summary": "アニメーションの描画モードを固定",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "anm_mode",
+      "kind": {
+        "max": 2147483647,
+        "min": -2147483648,
+        "type": "int"
+      },
+      "label": "ANM draw mode",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "--anm 强制使用的绘制模式",
+        "label": "ANM 绘制模式",
+        "summary": "强制指定动画的绘制模式",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Forced draw mode for the animations",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "log each frame's flushed sound effect ids",
+      "ja": {
+        "help": "フレームごとに鳴らした効果音 ID を記録する",
+        "label": "効果音ログ",
+        "summary": "毎フレームの効果音を記録",
+        "unit": "",
+        "words": []
+      },
+      "key": "se_log",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Log sound effects",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "记录每帧输出的音效 ID",
+        "label": "记录音效",
+        "summary": "记录每帧播放的音效",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Log the sound effects of each frame",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "write a plain-text draw log: <path>[,from-to] (.xz logs: session / drawrun tools)",
+      "ja": {
+        "help": "テキスト形式の描画ログを書く: <path>[,from-to]（.xz ログは session / drawrun ツール）",
+        "label": "描画ログ",
+        "summary": "すべての描画をテキストで記録",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "drawlog",
+      "kind": {
+        "format": "PATH[,A-B | ,dA-B]",
+        "type": "text"
+      },
+      "label": "Draw log",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "web"
+      ],
+      "ru": {
+        "help": "写出纯文本绘制日志：<path>[,from-to]（.xz 日志由 session / drawrun 工具处理）",
+        "label": "绘制日志",
+        "summary": "以文本记录所有绘制",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Write a text log of every draw",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "tests: result-screen screenshots at those frames",
+      "ja": {
+        "help": "テスト用: そのフレームでリザルト画面のスクリーンショットを撮る",
+        "label": "リザルト画面のスクリーンショット",
+        "summary": "テスト用のリザルト画面スクリーンショット",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "result_shots",
+      "kind": {
+        "format": "K,...",
+        "type": "text"
+      },
+      "label": "Result screenshots",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "测试用：在这些帧截取结算画面",
+        "label": "结算画面截图",
+        "summary": "测试用的结算画面截图",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Result screen screenshots for tests",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "4000",
+      "group": "tools",
+      "help": "tests: frames per shot type in the scripted player test",
+      "ja": {
+        "help": "テスト用: スクリプトによる自機テストでの自機ごとのフレーム数",
+        "label": "自機ごとのテストフレーム数",
+        "summary": "自機テストでの自機ごとのフレーム数",
+        "unit": " フレーム",
+        "words": []
+      },
+      "key": "test_frames",
+      "kind": {
+        "max": 4294967295,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Test frames per shot",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "测试用：脚本自机测试中每个机体组合的帧数",
+        "label": "每个机体的测试帧数",
+        "summary": "自机测试中每个机体组合的帧数",
+        "unit": " 帧",
+        "words": []
+      },
+      "summary": "Frames per shot type in the player test",
+      "unit": " frames",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "session tool: RNG call sites of that menu frame",
+      "ja": {
+        "help": "セッションツール: そのメニューフレームの乱数呼び出し元",
+        "label": "セッション乱数呼び出し",
+        "summary": "メニューフレームでの乱数呼び出しを記録",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "session_rng",
+      "kind": {
+        "max": 9223372036854775807,
+        "min": -9223372036854775808,
+        "type": "int"
+      },
+      "label": "Session RNG sites",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "会话工具：该菜单帧的随机数调用点",
+        "label": "会话随机数调用点",
+        "summary": "记录菜单帧中的随机数调用",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Log random calls of a menu frame",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "session tool: player and items after each calc of menu frames A..B",
+      "ja": {
+        "help": "セッションツール: メニューフレーム A..B の各処理後の自機とアイテム",
+        "label": "セッションダンプ",
+        "summary": "メニューフレーム間の自機とアイテムを記録",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "session_dump",
+      "kind": {
+        "format": "A-B",
+        "type": "text"
+      },
+      "label": "Session dump",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "会话工具：菜单帧 A..B 每次计算后的自机与道具",
+        "label": "会话转储",
+        "summary": "记录菜单帧期间的自机和道具",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Log player and items over menu frames",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "session tool: also dump player bullets",
+      "ja": {
+        "help": "セッションツール: 自機弾もダンプする",
+        "label": "セッション自機弾",
+        "summary": "自機弾も記録",
+        "unit": "",
+        "words": []
+      },
+      "key": "session_pb",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Session player bullets",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "会话工具：同时转储自机子弹",
+        "label": "会话自机子弹",
+        "summary": "同时记录自机子弹",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Also log player bullets",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "demosync tool: enemies and bullets per frame",
+      "ja": {
+        "help": "demosync ツール: フレームごとの敵と弾",
+        "label": "弾ダンプ",
+        "summary": "毎フレームの敵と弾を記録",
+        "unit": "",
+        "words": []
+      },
+      "key": "bdump",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Bullet dump",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "demosync 工具：每帧的敌人和弹幕",
+        "label": "弹幕转储",
+        "summary": "记录每帧的敌人和弹幕",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Log enemies and bullets each frame",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "demosync tool: player and items per frame",
+      "ja": {
+        "help": "demosync ツール: フレームごとの自機とアイテム",
+        "label": "アイテムダンプ",
+        "summary": "毎フレームの自機とアイテムを記録",
+        "unit": "",
+        "words": []
+      },
+      "key": "idump",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Item dump",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "demosync 工具：每帧的自机和道具",
+        "label": "道具转储",
+        "summary": "记录每帧的自机和道具",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Log player and items each frame",
+      "unit": "",
+      "words": []
+    },
+    {
+      "audience": "dev",
+      "default": "",
+      "group": "tools",
+      "help": "demosync tool: effects of that type per frame",
+      "ja": {
+        "help": "demosync ツール: フレームごとのその種類のエフェクト",
+        "label": "エフェクトダンプ",
+        "summary": "毎フレームの指定種類のエフェクトを記録",
+        "unit": "",
+        "words": [
+          {
+            "label": "オフ",
+            "value": ""
+          }
+        ]
+      },
+      "key": "edump",
+      "kind": {
+        "max": 255,
+        "min": 0,
+        "type": "int"
+      },
+      "label": "Effect dump",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "demosync 工具：每帧该类型的特效",
+        "label": "特效转储",
+        "summary": "记录每帧某一类型的特效",
+        "unit": "",
+        "words": [
+          {
+            "label": "关闭",
+            "value": ""
+          }
+        ]
+      },
+      "summary": "Log effects of one type each frame",
+      "unit": "",
+      "words": [
+        {
+          "label": "Off",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "audience": "dev",
+      "default": "off",
+      "group": "tools",
+      "help": "tests: print every parsed .sht file",
+      "ja": {
+        "help": "テスト用: 読み込んだ .sht ファイルをすべて表示する",
+        "label": "ショットファイルダンプ",
+        "summary": "読み込んだショットファイルをすべて表示",
+        "unit": "",
+        "words": []
+      },
+      "key": "sht_dump",
+      "kind": {
+        "type": "bool"
+      },
+      "label": "Shot file dump",
+      "persist": false,
+      "platforms": [
+        "desktop",
+        "android"
+      ],
+      "ru": {
+        "help": "测试用：输出所有已解析的 .sht 文件",
+        "label": "机体文件转储",
+        "summary": "输出所有已解析的机体文件",
+        "unit": "",
+        "words": []
+      },
+      "summary": "Print every parsed shot file",
+      "unit": "",
+      "words": []
+    }
+  ],
+  "groups": [
+    {
+      "id": "common",
+      "ja": {
+        "title": "よく使う"
+      },
+      "ru": {
+        "title": "常用"
+      },
+      "title": "Common"
+    },
+    {
+      "id": "game_data",
+      "ja": {
+        "title": "ゲームデータ"
+      },
+      "ru": {
+        "title": "游戏数据"
+      },
+      "title": "Game data"
+    },
+    {
+      "id": "language",
+      "ja": {
+        "title": "言語"
+      },
+      "ru": {
+        "title": "语言"
+      },
+      "title": "Language"
+    },
+    {
+      "id": "display",
+      "ja": {
+        "title": "画面"
+      },
+      "ru": {
+        "title": "显示"
+      },
+      "title": "Display"
+    },
+    {
+      "id": "sound",
+      "ja": {
+        "title": "サウンド"
+      },
+      "ru": {
+        "title": "声音"
+      },
+      "title": "Sound"
+    },
+    {
+      "id": "accessibility",
+      "ja": {
+        "title": "アクセシビリティ"
+      },
+      "ru": {
+        "title": "辅助功能"
+      },
+      "title": "Accessibility"
+    },
+    {
+      "id": "touch",
+      "ja": {
+        "title": "タッチ操作"
+      },
+      "ru": {
+        "title": "触屏操作"
+      },
+      "title": "Touch controls"
+    },
+    {
+      "id": "start_game",
+      "ja": {
+        "title": "ゲーム開始"
+      },
+      "ru": {
+        "title": "游戏开始"
+      },
+      "title": "Start game"
+    },
+    {
+      "id": "cheats",
+      "ja": {
+        "title": "チート／デバッグ"
+      },
+      "ru": {
+        "title": "作弊/调试"
+      },
+      "title": "Cheats/debug"
+    },
+    {
+      "id": "tools",
+      "ja": {
+        "title": "録画／ツール"
+      },
+      "ru": {
+        "title": "录制/工具"
+      },
+      "title": "Recording/tools"
+    }
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "ru"
+  ],
+  "version": 3
+}
