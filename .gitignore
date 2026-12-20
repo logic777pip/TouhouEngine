@@ -32,8 +32,13 @@ lang_*/
 *.aab
 *.keystore
 *.jks
+*.p12
+*.pfx
+*.pem
 keystore.properties
-android/local.properties
+local.properties
+.env
+*.env
 android/.gradle/
 android/.kotlin/
 android/build/
